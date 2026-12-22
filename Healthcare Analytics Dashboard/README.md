@@ -36,6 +36,7 @@ The analysis was guided by the following business questions.
 <a href="https://www.kaggle.com/datasets/prasad22/healthcare-dataset?resource=download">Kaggle Healthcare Dataset</a> 
 or
 <a href="https://github.com/kibeth2011/PowerBI-Projects/tree/main/Healthcare%20Analytics%20Dashboard/Dataset/healthcare_dataset.csv">Download</a>
+
 The dataset is synthetic. It does not represent actual hospital records or the performance of real healthcare institutions.
 
 ## Tools and Technologies
